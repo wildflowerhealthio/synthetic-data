@@ -3,7 +3,7 @@
   "asOf": "2026-09-28T12:00:00.000Z",
   "generator": {
     "name": "synthetic-data-core-js",
-    "wildflowerCommit": "43c80549931c7cd487113fd29a0a909139c4f968"
+    "wildflowerCommit": "de92d1456eb398e11f48407f8e54b28b71499c90"
   },
   "people": [
     {
@@ -13,6 +13,7 @@
       "patientIds": [
         "wf-a6782d6c4dd5bfda9523844d69a75e57"
       ],
+      "bundle": "people/warren.json",
       "resources": [
         "fhir/DiagnosticReport/wf-0694a5cd6977463b09d4556ec4ff1814.json",
         "fhir/DiagnosticReport/wf-11b6bfd2a4eab4ee4c86af09d92ba705.json",
@@ -40,7 +41,7 @@
         "fhir/DiagnosticReport/wf-f41279cdd15298f00664654c5110a90b.json",
         "fhir/DocumentReference/wf-63eba50b0c99aaf3418df93e48de1f6e.json",
         "fhir/DocumentReference/wf-d839e8a41a9813efd871f04c7a6572fe.json",
-        "fhir/ImagingStudy/wf-c10a3ee67fe96f06063e7fa5fde1b961.json",
+        "fhir/ImagingStudy/wf-5c140ac2313b95a10702baf764be1180.json",
         "fhir/MedicationDispense/wf-33329f9498f0ac75803695a614ceecee.json",
         "fhir/MedicationDispense/wf-497d2f3702afa7df5b1586e70dcf74d4.json",
         "fhir/MedicationDispense/wf-512747e31202c5b9674907efad1d7baa.json",
@@ -90,8 +91,10 @@
         "fhir/Observation/wf-f29d40520ef915b05c5006ee369c1359.json",
         "fhir/Observation/wf-f86a7d4f50628f96cc2893369bc3cb67.json",
         "fhir/Patient/wf-a6782d6c4dd5bfda9523844d69a75e57.json",
+        "fhir/Practitioner/wf-4c5c5e98e1f1d38002c1de396ad584cb.json",
+        "fhir/Practitioner/wf-bb955de18c15c4cb556266acce151ae8.json",
         "fhir/Practitioner/wf-ca64e6ac92a549826c3b253b496cd7b5.json",
-        "fhir/ServiceRequest/wf-ec92b276ee11a81d255b9eafd03cdc8e.json"
+        "fhir/ServiceRequest/wf-1871858e03f08f6ce4110df1aa6ac885.json"
       ],
       "staticFiles": [
         "dicom/warren-ashford-chest-x-ray.dcm",
@@ -105,6 +108,7 @@
       "patientIds": [
         "wf-5e2a9156e992514367f250eb3207554a"
       ],
+      "bundle": "people/tyra.json",
       "resources": [
         "fhir/DiagnosticReport/wf-80c5ff77a82ab0adeefdee0d26509fc2.json",
         "fhir/DiagnosticReport/wf-ada27e7a4992f0e031687c4ffc626843.json",
@@ -2261,6 +2265,7 @@
         "fhir/Observation/wf-ffa7926a417b23955cf70dc94dbd7690.json",
         "fhir/Observation/wf-ffcf5265778b3015fe524bffdba93ae4.json",
         "fhir/Patient/wf-5e2a9156e992514367f250eb3207554a.json",
+        "fhir/Practitioner/wf-089f47fca54a8bdf35ddecfb67ba7204.json",
         "fhir/Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f.json"
       ],
       "staticFiles": [
@@ -2274,6 +2279,7 @@
       "patientIds": [
         "wf-4ef29cda5e75dd2dbd7683dead05550c"
       ],
+      "bundle": "people/beau.json",
       "resources": [
         "fhir/DiagnosticReport/wf-661ce0716ceddc77a8bb8a0ddbdf6904.json",
         "fhir/DiagnosticReport/wf-9586498f1375e9660a790be434a02bf9.json",
@@ -2332,6 +2338,7 @@
         "fhir/Observation/wf-db8213b59bde66fe87a09e3006a06bef.json",
         "fhir/Observation/wf-f68c2f9e9c2497b52fd96b64c5e1b10a.json",
         "fhir/Patient/wf-4ef29cda5e75dd2dbd7683dead05550c.json",
+        "fhir/Practitioner/wf-089f47fca54a8bdf35ddecfb67ba7204.json",
         "fhir/Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f.json"
       ],
       "staticFiles": [
@@ -2345,6 +2352,7 @@
       "patientIds": [
         "wf-81f66c17277a52a17c4abf130839435c"
       ],
+      "bundle": "people/fern.json",
       "resources": [
         "fhir/DiagnosticReport/wf-317107d1ebda2010889697cdf16d7d6f.json",
         "fhir/DiagnosticReport/wf-40af2820cd85c8043887bd789488f8eb.json",
@@ -2409,6 +2417,7 @@
         "fhir/Observation/wf-f0b684feebf98e1d9af6b9643ca483d4.json",
         "fhir/Patient/wf-81f66c17277a52a17c4abf130839435c.json",
         "fhir/Practitioner/wf-0ba42494b0f0707bd70f7fb601fabf8c.json",
+        "fhir/Practitioner/wf-12454a417182a912e7275eb526989141.json",
         "fhir/Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f.json"
       ],
       "staticFiles": [
@@ -2418,7 +2427,7 @@
   ],
   "totals": {
     "people": 4,
-    "resources": 2354,
+    "resources": 2358,
     "staticFiles": 5
   }
 }

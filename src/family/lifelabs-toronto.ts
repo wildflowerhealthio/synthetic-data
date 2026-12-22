@@ -1,4 +1,5 @@
 import { type Laboratory, PrintedRange } from '@wildflowerhealthio/synthetic-data-lifelabs/story'
+import { DateTime } from 'effect'
 
 const { atLeast, below, between, eitherSex } = PrintedRange
 
@@ -56,7 +57,7 @@ const bySex = (
 const lifeLabsToronto: Laboratory.Laboratory = {
   addressLines: ['100 International Blvd.', 'Toronto, Ontario', 'Canada M9W 6J6'],
   licence: '#5687',
-  timeZone: 'America/Toronto',
+  timeZone: DateTime.zoneUnsafeMakeNamed('America/Toronto'),
   tests: [
     {
       storyTest: 'WBC',

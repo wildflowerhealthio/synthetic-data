@@ -90,6 +90,7 @@
       "url": "http://schemas.carebook.com/v1/fhir/medicationrequest/extension/medicationrecord-processor",
       "valueReference": {
         "extension": [],
+        "display": "Rexall (store 7128)",
         "identifier": {
           "extension": [],
           "value": "pharmacy-7128"
@@ -179,6 +180,7 @@
       "system": "https://rexall-prd-tunnel.letsbewell.ca/enduser/health/v1/fhir/stu3/Practitioner",
       "value": "b9999489-0975-4a13-a030-f49dd4b7492e"
     },
+    "reference": "Practitioner/wf-bb955de18c15c4cb556266acce151ae8",
     "type": "Practitioner"
   },
   "reasonCode": [],

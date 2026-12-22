@@ -13,8 +13,13 @@
   "name": [
     {
       "extension": [],
-      "given": [],
-      "prefix": [],
+      "family": "MORIN",
+      "given": [
+        "LUCIE"
+      ],
+      "prefix": [
+        "DR."
+      ],
       "suffix": [],
       "text": "MORIN DR. LUCIE"
     }

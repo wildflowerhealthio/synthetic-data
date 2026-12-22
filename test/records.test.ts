@@ -98,11 +98,15 @@ describe('the Shoppers accounts', () => {
     expect(identifiers.filter((identifier) => pcids.has(identifier.value ?? ''))).toEqual([])
   })
 
-  test('share nothing between people', () => {
-    const keys = ['tyra', 'beau', 'fern'].flatMap((key) =>
-      recordsOf(key).resources.pharmacy.map((resource) => `${resource.resourceType}/${resource.id}`)
-    )
-    expect(new Set(keys).size).toBe(keys.length)
+  test('share only the prescriber two people have in common', () => {
+    const resources = ['tyra', 'beau', 'fern'].flatMap((key) => recordsOf(key).resources.pharmacy)
+    const keys = resources.map((resource) => `${resource.resourceType}/${resource.id}`)
+    const shared = resources.filter((_, index) => keys.indexOf(keys[index] ?? '') !== index)
+    expect(
+      shared.map((resource) =>
+        resource.resourceType === 'Practitioner' ? resource.name[0]?.text : resource.resourceType
+      )
+    ).toEqual(['DR S BHATT'])
   })
 })
 

@@ -1,0 +1,5436 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "id": "wf-661ce0716ceddc77a8bb8a0ddbdf6904",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/lab-number",
+            "value": "2026-NH9005485"
+          }
+        ],
+        "basedOn": [],
+        "status": "final",
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "LAB",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "11502-2",
+              "display": "Laboratory report",
+              "system": "http://loinc.org/"
+            }
+          ],
+          "text": "Chemistry"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "issued": "2026-08-09T18:58:00.000Z",
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "resultsInterpreter": [
+          {
+            "extension": [],
+            "display": "BHATT DR. SUNITA",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "BHATT DR. SUNITA"
+            },
+            "reference": "Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f",
+            "type": "Practitioner"
+          }
+        ],
+        "specimen": [],
+        "result": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-NH9005485/Chemistry/Creatinine/0"
+            },
+            "reference": "Observation/wf-a8647525abd5c45fb1c966b4dac5bc6a",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-NH9005485/Chemistry/eGFR/1"
+            },
+            "reference": "Observation/wf-52df9626ec9cc5f6a66f2459641d358b",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-NH9005485/Chemistry/Potassium/2"
+            },
+            "reference": "Observation/wf-dab069244908d6258cfa3a948458cb3e",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-NH9005485/Chemistry/Cholesterol/3"
+            },
+            "reference": "Observation/wf-bad4d37a2a9a30a1c08aa6fed2c7201a",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-NH9005485/Chemistry/Triglycerides/4"
+            },
+            "reference": "Observation/wf-1934009b92be53a99d344ddb60e00012",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-NH9005485/Chemistry/HDL Cholesterol/5"
+            },
+            "reference": "Observation/wf-65ca4e8dff86b50873b1cd068d2d462b",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-NH9005485/Chemistry/LDL Cholesterol/6"
+            },
+            "reference": "Observation/wf-50450c2d547f4b3dc4eec33a0798d562",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-NH9005485/Chemistry/Non-HDL Cholesterol/7"
+            },
+            "reference": "Observation/wf-94be88c1736dc7c4e6517ce08c277263",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-NH9005485/Chemistry/Chol/HDL Ratio/8"
+            },
+            "reference": "Observation/wf-a82304a9b21468c2745961251dfb8b8b",
+            "type": "Observation"
+          }
+        ],
+        "imagingStudy": [],
+        "media": [],
+        "conclusionCode": [],
+        "presentedForm": [],
+        "resourceType": "DiagnosticReport"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-9586498f1375e9660a790be434a02bf9",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/lab-number",
+            "value": "2026-ZD4718655"
+          }
+        ],
+        "basedOn": [],
+        "status": "final",
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "LAB",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "11502-2",
+              "display": "Laboratory report",
+              "system": "http://loinc.org/"
+            }
+          ],
+          "text": "Chemistry"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "issued": "2026-02-10T21:07:00.000Z",
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "resultsInterpreter": [
+          {
+            "extension": [],
+            "display": "BHATT DR. SUNITA",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "BHATT DR. SUNITA"
+            },
+            "reference": "Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f",
+            "type": "Practitioner"
+          }
+        ],
+        "specimen": [],
+        "result": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-ZD4718655/Chemistry/Creatinine/0"
+            },
+            "reference": "Observation/wf-89ba6c3958762b80046fc8a0549b3655",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-ZD4718655/Chemistry/eGFR/1"
+            },
+            "reference": "Observation/wf-37284a204e3968016c2aa93ac6fe7914",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-ZD4718655/Chemistry/Potassium/2"
+            },
+            "reference": "Observation/wf-4009c971be4d97fcd4543a08558bd413",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-ZD4718655/Chemistry/Cholesterol/3"
+            },
+            "reference": "Observation/wf-7f0b3dd4736d12941827ddc90c89c0e3",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-ZD4718655/Chemistry/Triglycerides/4"
+            },
+            "reference": "Observation/wf-86c078eab77a7e6842c60006a8e4dedf",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-ZD4718655/Chemistry/HDL Cholesterol/5"
+            },
+            "reference": "Observation/wf-f68c2f9e9c2497b52fd96b64c5e1b10a",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-ZD4718655/Chemistry/LDL Cholesterol/6"
+            },
+            "reference": "Observation/wf-a649ba43980f54a8e1d0825eae468fbb",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-ZD4718655/Chemistry/Non-HDL Cholesterol/7"
+            },
+            "reference": "Observation/wf-60b30ffb430fe055b3e92c9b8f513b66",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-ZD4718655/Chemistry/Chol/HDL Ratio/8"
+            },
+            "reference": "Observation/wf-6a60529c9fa1da31ebd29a5ad9cb0840",
+            "type": "Observation"
+          }
+        ],
+        "imagingStudy": [],
+        "media": [],
+        "conclusionCode": [],
+        "presentedForm": [],
+        "resourceType": "DiagnosticReport"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-d0a36a4c2ea4107b470363e89def4fc4",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/lab-number",
+            "value": "2026-GR6125563"
+          }
+        ],
+        "basedOn": [],
+        "status": "final",
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "LAB",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "11502-2",
+              "display": "Laboratory report",
+              "system": "http://loinc.org/"
+            }
+          ],
+          "text": "Chemistry"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "issued": "2026-05-11T19:04:00.000Z",
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "resultsInterpreter": [
+          {
+            "extension": [],
+            "display": "BHATT DR. SUNITA",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "BHATT DR. SUNITA"
+            },
+            "reference": "Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f",
+            "type": "Practitioner"
+          }
+        ],
+        "specimen": [],
+        "result": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-GR6125563/Chemistry/Creatinine/0"
+            },
+            "reference": "Observation/wf-32a1c2ce289da2736208ab7d559c6b3a",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-GR6125563/Chemistry/eGFR/1"
+            },
+            "reference": "Observation/wf-2ce1de56deddc29674428034ceef7237",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-GR6125563/Chemistry/Potassium/2"
+            },
+            "reference": "Observation/wf-ce1fe4fb36b4aed9aa3d242c648604e6",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-GR6125563/Chemistry/Cholesterol/3"
+            },
+            "reference": "Observation/wf-b1170e053e83b489ab4d4351b17cd59e",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-GR6125563/Chemistry/Triglycerides/4"
+            },
+            "reference": "Observation/wf-d5c147fd9fde9dc9ec43a7b59249e1de",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-GR6125563/Chemistry/HDL Cholesterol/5"
+            },
+            "reference": "Observation/wf-7989dda286b105547737ba27d7039abb",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-GR6125563/Chemistry/LDL Cholesterol/6"
+            },
+            "reference": "Observation/wf-23f74f5ab675e41193ff268cc7cc76b2",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-GR6125563/Chemistry/Non-HDL Cholesterol/7"
+            },
+            "reference": "Observation/wf-8d96493057197be89e5a819b4d517d0b",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-GR6125563/Chemistry/Chol/HDL Ratio/8"
+            },
+            "reference": "Observation/wf-8ba7ff20dc06317a7eb08e30efa098cf",
+            "type": "Observation"
+          }
+        ],
+        "imagingStudy": [],
+        "media": [],
+        "conclusionCode": [],
+        "presentedForm": [],
+        "resourceType": "DiagnosticReport"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-f75e842351487f0c344d1a46faa185d3",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/lab-number",
+            "value": "2025-EM4004122"
+          }
+        ],
+        "basedOn": [],
+        "status": "final",
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "LAB",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "11502-2",
+              "display": "Laboratory report",
+              "system": "http://loinc.org/"
+            }
+          ],
+          "text": "Chemistry"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "issued": "2025-08-19T21:40:00.000Z",
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "resultsInterpreter": [
+          {
+            "extension": [],
+            "display": "BHATT DR. SUNITA",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "BHATT DR. SUNITA"
+            },
+            "reference": "Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f",
+            "type": "Practitioner"
+          }
+        ],
+        "specimen": [],
+        "result": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2025-EM4004122/Chemistry/Creatinine/0"
+            },
+            "reference": "Observation/wf-db8213b59bde66fe87a09e3006a06bef",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2025-EM4004122/Chemistry/eGFR/1"
+            },
+            "reference": "Observation/wf-7465774735d0ced3011d5924b41f0162",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2025-EM4004122/Chemistry/Potassium/2"
+            },
+            "reference": "Observation/wf-3664a17c6cfb232a3be42d3e9c50482d",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2025-EM4004122/Chemistry/Cholesterol/3"
+            },
+            "reference": "Observation/wf-c76eaa133d8facfa22cbdb739747b32d",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2025-EM4004122/Chemistry/Triglycerides/4"
+            },
+            "reference": "Observation/wf-53fb07c0f09f6c1e6fb1092b8e8cc359",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2025-EM4004122/Chemistry/HDL Cholesterol/5"
+            },
+            "reference": "Observation/wf-06bcdc39e3f1221b7374d7f60210f5dc",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2025-EM4004122/Chemistry/LDL Cholesterol/6"
+            },
+            "reference": "Observation/wf-b9814bd7274613927b6581cb9f7214b9",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2025-EM4004122/Chemistry/Non-HDL Cholesterol/7"
+            },
+            "reference": "Observation/wf-d8d0039c9e5d031bbf3bf573ac5d6a50",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2025-EM4004122/Chemistry/Chol/HDL Ratio/8"
+            },
+            "reference": "Observation/wf-cb908402a172c3a7285594e204c1bf4a",
+            "type": "Observation"
+          }
+        ],
+        "imagingStudy": [],
+        "media": [],
+        "conclusionCode": [],
+        "presentedForm": [],
+        "resourceType": "DiagnosticReport"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-06897530f238966097077906dbabb401",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [],
+        "status": "current",
+        "type": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "har-archive",
+              "system": "https://wildflowerhealth.io/fhir/CodeSystem/web-trace"
+            }
+          ]
+        },
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "har-archive",
+                "system": "https://wildflowerhealth.io/fhir/CodeSystem/web-trace"
+              }
+            ]
+          }
+        ],
+        "author": [],
+        "relatesTo": [],
+        "description": "HAR archive: beau-hartman-shoppers.har",
+        "securityLabel": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "raw",
+                "system": "https://wildflowerhealth.io/fhir/CodeSystem/web-trace-redaction"
+              }
+            ]
+          }
+        ],
+        "content": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "attachment": {
+              "extension": [],
+              "contentType": "application/json",
+              "url": "har/beau-hartman-shoppers.har",
+              "hash": "+FVt8h5XdJnFMwpmI5ERaaePOr9IBhjsznJTxi4Thqc=",
+              "size": 31416,
+              "title": "beau-hartman-shoppers.har"
+            }
+          }
+        ],
+        "resourceType": "DocumentReference"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-18541d24c52565eb897aa6617b021f70",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "40abc117-3ba5-4c7d-a6e0-d42b09b3aa2b"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02310910",
+              "display": "Atorvastatin 40mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Teva-Atorvastatin"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "1fee8e4e-6503-4861-a762-6a252147a3cf"
+            },
+            "reference": "MedicationRequest/wf-beca00bed9f496c591f1c1196557d6c4",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2026-08-17T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-1eabd0ed2f2eacd629411386aa727971",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "edc37d5a-aba7-494c-9bdc-bb8b01835391"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02544253",
+              "display": "Bisoprolol 2.5mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Sandoz Bisoprolol"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "2e6bcf05-d29d-4653-9fbc-bf301ab75c30"
+            },
+            "reference": "MedicationRequest/wf-a5c21eff9983ec656e8b35a3a454304c",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2025-12-13T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-441ce2817c784a547abaed5e33d70b0b",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "b9415bb6-dd5e-49f7-a730-21151dc6ed96"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02310910",
+              "display": "Atorvastatin 40mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Teva-Atorvastatin"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "1fee8e4e-6503-4861-a762-6a252147a3cf"
+            },
+            "reference": "MedicationRequest/wf-beca00bed9f496c591f1c1196557d6c4",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2026-02-14T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-4d90dc6f2c4497da9ae094ee9f9af465",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "87354eac-2496-40e0-84a3-94a4c99bebc6"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02310910",
+              "display": "Atorvastatin 40mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Teva-Atorvastatin"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "1fee8e4e-6503-4861-a762-6a252147a3cf"
+            },
+            "reference": "MedicationRequest/wf-beca00bed9f496c591f1c1196557d6c4",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2026-05-15T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-5d28c9d0e4795808b0880eb0539c7b7f",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "692e5004-2178-4a5c-9fe8-8a6b345d0d04"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02256134",
+              "display": "Bisoprolol 5mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Apo-Bisoprolol"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "926ce46e-6a92-4a70-b5ae-1f10c32e825e"
+            },
+            "reference": "MedicationRequest/wf-eb466024d26ae292f1d34cfd7051f547",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2026-09-13T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a1d218f0406c323251fa66c0a5aba1a1",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "71867c6d-0fb6-4393-b431-f5f6b6607ce6"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02256134",
+              "display": "Bisoprolol 5mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Apo-Bisoprolol"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "e9916984-d966-459a-bb1e-57d0be2bda5a"
+            },
+            "reference": "MedicationRequest/wf-f9842c3f844bc4f3d033e032c1856e42",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2026-06-14T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-b0710bedd4feefdcc8da45b55d029faf",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "aa6bd675-f658-487b-9e16-02454196b6cd"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02256134",
+              "display": "Bisoprolol 5mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Apo-Bisoprolol"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "e9916984-d966-459a-bb1e-57d0be2bda5a"
+            },
+            "reference": "MedicationRequest/wf-f9842c3f844bc4f3d033e032c1856e42",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2026-03-14T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-b2807874a615a01f02596729fa9586e0",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "9a8d9afb-7eee-472a-a792-8dce52495815"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02310902",
+              "display": "Atorvastatin 20mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Teva-Atorvastatin"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "07f530c0-af25-4544-aab9-025072ccfc80"
+            },
+            "reference": "MedicationRequest/wf-f20db245d7e4bbf36a8db2d63051a462",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2025-08-24T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-b48a004f3f50322a9cb3b2dff35e7fe5",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "3c4f30d9-2eff-4149-90ba-c19186a9f095"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02544253",
+              "display": "Bisoprolol 2.5mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Sandoz Bisoprolol"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "2e6bcf05-d29d-4653-9fbc-bf301ab75c30"
+            },
+            "reference": "MedicationRequest/wf-a5c21eff9983ec656e8b35a3a454304c",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2025-09-13T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-d83fc503ad3dbdb83a6abaec16b6bfe7",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "9463e248-fc67-4151-9ec2-27ba7cc14a76"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02310902",
+              "display": "Atorvastatin 20mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Teva-Atorvastatin"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "07f530c0-af25-4544-aab9-025072ccfc80"
+            },
+            "reference": "MedicationRequest/wf-f20db245d7e4bbf36a8db2d63051a462",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 90
+        },
+        "whenHandedOver": "2025-11-22T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a5c21eff9983ec656e8b35a3a454304c",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+            "value": "2e6bcf05-d29d-4653-9fbc-bf301ab75c30"
+          },
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-number",
+            "value": "9983058"
+          }
+        ],
+        "status": "stopped",
+        "statusReason": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "UNABLE_TO_RENEW_ONLINE",
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/CodeSystem/prescription-status-type"
+            }
+          ],
+          "text": "Unable to renew online"
+        },
+        "intent": "order",
+        "category": [],
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02544253",
+              "display": "Bisoprolol 2.5mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Sandoz Bisoprolol"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "authoredOn": "2025-12-13T00:00:00.000Z",
+        "requester": {
+          "extension": [],
+          "display": "DR S BHATT",
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+            "value": "DR S BHATT"
+          },
+          "reference": "Practitioner/wf-089f47fca54a8bdf35ddecfb67ba7204",
+          "type": "Practitioner"
+        },
+        "reasonCode": [],
+        "reasonReference": [],
+        "instantiatesCanonical": [],
+        "instantiatesUri": [],
+        "basedOn": [],
+        "insurance": [],
+        "note": [
+          {
+            "extension": [],
+            "text": "Contact your Pharmacy Team for more details"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "text": "TAKE 1 TABLET (=2.5MG) BY MOUTH ONCE DAILY",
+            "additionalInstruction": [],
+            "doseAndRate": []
+          }
+        ],
+        "dispenseRequest": {
+          "extension": [],
+          "modifierExtension": [],
+          "validityPeriod": {
+            "extension": [],
+            "end": "2026-09-13T00:00:00.000Z",
+            "start": "2025-12-13T00:00:00.000Z"
+          },
+          "numberOfRepeatsAllowed": 0,
+          "quantity": {
+            "extension": [],
+            "value": 90
+          },
+          "performer": {
+            "extension": [],
+            "display": "Shoppers Drug Mart (store 1238)",
+            "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+          }
+        },
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationRequest"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-beca00bed9f496c591f1c1196557d6c4",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+            "value": "1fee8e4e-6503-4861-a762-6a252147a3cf"
+          },
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-number",
+            "value": "1713925"
+          }
+        ],
+        "status": "active",
+        "statusReason": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "READY_FOR_REFILL",
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/CodeSystem/prescription-status-type"
+            }
+          ],
+          "text": "Ready for refill"
+        },
+        "intent": "order",
+        "category": [],
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02310910",
+              "display": "Atorvastatin 40mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Teva-Atorvastatin"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "authoredOn": "2026-08-17T00:00:00.000Z",
+        "requester": {
+          "extension": [],
+          "display": "DR S BHATT",
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+            "value": "DR S BHATT"
+          },
+          "reference": "Practitioner/wf-089f47fca54a8bdf35ddecfb67ba7204",
+          "type": "Practitioner"
+        },
+        "reasonCode": [],
+        "reasonReference": [],
+        "instantiatesCanonical": [],
+        "instantiatesUri": [],
+        "basedOn": [],
+        "insurance": [],
+        "note": [
+          {
+            "extension": [],
+            "text": "Request a refill and we will let you know when it is ready"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "text": "TAKE 1 TABLET (=40MG) BY MOUTH ONCE DAILY AT BEDTIME",
+            "additionalInstruction": [],
+            "doseAndRate": []
+          }
+        ],
+        "dispenseRequest": {
+          "extension": [],
+          "modifierExtension": [],
+          "validityPeriod": {
+            "extension": [],
+            "end": "2026-11-15T00:00:00.000Z",
+            "start": "2026-08-17T00:00:00.000Z"
+          },
+          "numberOfRepeatsAllowed": 1,
+          "quantity": {
+            "extension": [],
+            "value": 90
+          },
+          "expectedSupplyDuration": {
+            "extension": [],
+            "code": "d",
+            "system": "http://unitsofmeasure.org",
+            "unit": "day",
+            "value": 90
+          },
+          "performer": {
+            "extension": [],
+            "display": "Shoppers Drug Mart (store 1238)",
+            "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+          }
+        },
+        "priorPrescription": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-number",
+            "value": "4993525"
+          }
+        },
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationRequest"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-eb466024d26ae292f1d34cfd7051f547",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+            "value": "926ce46e-6a92-4a70-b5ae-1f10c32e825e"
+          },
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-number",
+            "value": "3604183"
+          }
+        ],
+        "status": "active",
+        "statusReason": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "READY_FOR_REFILL",
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/CodeSystem/prescription-status-type"
+            }
+          ],
+          "text": "Ready for refill"
+        },
+        "intent": "order",
+        "category": [],
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02256134",
+              "display": "Bisoprolol 5mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Apo-Bisoprolol"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "authoredOn": "2026-09-13T00:00:00.000Z",
+        "requester": {
+          "extension": [],
+          "display": "DR S BHATT",
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+            "value": "DR S BHATT"
+          },
+          "reference": "Practitioner/wf-089f47fca54a8bdf35ddecfb67ba7204",
+          "type": "Practitioner"
+        },
+        "reasonCode": [],
+        "reasonReference": [],
+        "instantiatesCanonical": [],
+        "instantiatesUri": [],
+        "basedOn": [],
+        "insurance": [],
+        "note": [
+          {
+            "extension": [],
+            "text": "Request a refill and we will let you know when it is ready"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "text": "TAKE 1 TABLET (=5MG) BY MOUTH ONCE DAILY",
+            "additionalInstruction": [],
+            "doseAndRate": []
+          }
+        ],
+        "dispenseRequest": {
+          "extension": [],
+          "modifierExtension": [],
+          "validityPeriod": {
+            "extension": [],
+            "end": "2026-12-12T00:00:00.000Z",
+            "start": "2026-09-13T00:00:00.000Z"
+          },
+          "numberOfRepeatsAllowed": 3,
+          "quantity": {
+            "extension": [],
+            "value": 90
+          },
+          "expectedSupplyDuration": {
+            "extension": [],
+            "code": "d",
+            "system": "http://unitsofmeasure.org",
+            "unit": "day",
+            "value": 90
+          },
+          "performer": {
+            "extension": [],
+            "display": "Shoppers Drug Mart (store 1238)",
+            "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+          }
+        },
+        "priorPrescription": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-number",
+            "value": "5199468"
+          }
+        },
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationRequest"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-f20db245d7e4bbf36a8db2d63051a462",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+            "value": "07f530c0-af25-4544-aab9-025072ccfc80"
+          },
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-number",
+            "value": "4993525"
+          }
+        ],
+        "status": "stopped",
+        "statusReason": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "UNABLE_TO_RENEW_ONLINE",
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/CodeSystem/prescription-status-type"
+            }
+          ],
+          "text": "Unable to renew online"
+        },
+        "intent": "order",
+        "category": [],
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02310902",
+              "display": "Atorvastatin 20mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Teva-Atorvastatin"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "authoredOn": "2025-11-22T00:00:00.000Z",
+        "requester": {
+          "extension": [],
+          "display": "DR S BHATT",
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+            "value": "DR S BHATT"
+          },
+          "reference": "Practitioner/wf-089f47fca54a8bdf35ddecfb67ba7204",
+          "type": "Practitioner"
+        },
+        "reasonCode": [],
+        "reasonReference": [],
+        "instantiatesCanonical": [],
+        "instantiatesUri": [],
+        "basedOn": [],
+        "insurance": [],
+        "note": [
+          {
+            "extension": [],
+            "text": "Contact your Pharmacy Team for more details"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "text": "TAKE 1 TABLET (=20MG) BY MOUTH ONCE DAILY AT BEDTIME",
+            "additionalInstruction": [],
+            "doseAndRate": []
+          }
+        ],
+        "dispenseRequest": {
+          "extension": [],
+          "modifierExtension": [],
+          "validityPeriod": {
+            "extension": [],
+            "end": "2026-08-24T00:00:00.000Z",
+            "start": "2025-11-22T00:00:00.000Z"
+          },
+          "numberOfRepeatsAllowed": 2,
+          "quantity": {
+            "extension": [],
+            "value": 90
+          },
+          "performer": {
+            "extension": [],
+            "display": "Shoppers Drug Mart (store 1238)",
+            "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+          }
+        },
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationRequest"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-f9842c3f844bc4f3d033e032c1856e42",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+            "value": "e9916984-d966-459a-bb1e-57d0be2bda5a"
+          },
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-number",
+            "value": "5199468"
+          }
+        ],
+        "status": "stopped",
+        "statusReason": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "UNABLE_TO_RENEW_ONLINE",
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/CodeSystem/prescription-status-type"
+            }
+          ],
+          "text": "Unable to renew online"
+        },
+        "intent": "order",
+        "category": [],
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "02256134",
+              "display": "Bisoprolol 5mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Apo-Bisoprolol"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "authoredOn": "2026-06-14T00:00:00.000Z",
+        "requester": {
+          "extension": [],
+          "display": "DR S BHATT",
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+            "value": "DR S BHATT"
+          },
+          "reference": "Practitioner/wf-089f47fca54a8bdf35ddecfb67ba7204",
+          "type": "Practitioner"
+        },
+        "reasonCode": [],
+        "reasonReference": [],
+        "instantiatesCanonical": [],
+        "instantiatesUri": [],
+        "basedOn": [],
+        "insurance": [],
+        "note": [
+          {
+            "extension": [],
+            "text": "Contact your Pharmacy Team for more details"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "text": "TAKE 1 TABLET (=5MG) BY MOUTH ONCE DAILY",
+            "additionalInstruction": [],
+            "doseAndRate": []
+          }
+        ],
+        "dispenseRequest": {
+          "extension": [],
+          "modifierExtension": [],
+          "validityPeriod": {
+            "extension": [],
+            "end": "2027-03-14T00:00:00.000Z",
+            "start": "2026-06-14T00:00:00.000Z"
+          },
+          "numberOfRepeatsAllowed": 0,
+          "quantity": {
+            "extension": [],
+            "value": 90
+          },
+          "performer": {
+            "extension": [],
+            "display": "Shoppers Drug Mart (store 1238)",
+            "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+          }
+        },
+        "priorPrescription": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-number",
+            "value": "9983058"
+          }
+        },
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationRequest"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-06bcdc39e3f1221b7374d7f60210f5dc",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "HDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2025-EM4004122/Chemistry/HDL Cholesterol/5"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2025-08-19T21:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "low": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 1
+            },
+            "text": ">=1.00"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 1.02
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-1934009b92be53a99d344ddb60e00012",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Triglycerides"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-NH9005485/Chemistry/Triglycerides/4"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-09T18:58:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 1.7
+            },
+            "text": "<1.70"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 1.48
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-23f74f5ab675e41193ff268cc7cc76b2",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "LDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-GR6125563/Chemistry/LDL Cholesterol/6"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-11T19:04:00.000Z",
+        "note": [
+          {
+            "extension": [],
+            "text": "Calculated (Friedewald)."
+          }
+        ],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 3.5
+            },
+            "text": "<3.50"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 2.6
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-2ce1de56deddc29674428034ceef7237",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "eGFR"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-GR6125563/Chemistry/eGFR/1"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-11T19:04:00.000Z",
+        "note": [
+          {
+            "extension": [],
+            "text": "Calculated with the CKD-EPI 2021 equation."
+          }
+        ],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "low": {
+              "extension": [],
+              "code": "mL/min/{1.73_m2}",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mL/min/1.73m2",
+              "value": 60
+            },
+            "text": ">=60"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mL/min/{1.73_m2}",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mL/min/1.73m2",
+          "value": 92
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-32a1c2ce289da2736208ab7d559c6b3a",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Creatinine"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-GR6125563/Chemistry/Creatinine/0"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-11T19:04:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "umol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "umol/L",
+              "value": 115
+            },
+            "low": {
+              "extension": [],
+              "code": "umol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "umol/L",
+              "value": 60
+            },
+            "text": "60 - 115"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "umol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "umol/L",
+          "value": 89
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-3664a17c6cfb232a3be42d3e9c50482d",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Potassium"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2025-EM4004122/Chemistry/Potassium/2"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2025-08-19T21:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 5
+            },
+            "low": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 3.5
+            },
+            "text": "3.5 - 5.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 4.3
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-37284a204e3968016c2aa93ac6fe7914",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "eGFR"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-ZD4718655/Chemistry/eGFR/1"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-02-10T21:07:00.000Z",
+        "note": [
+          {
+            "extension": [],
+            "text": "Calculated with the CKD-EPI 2021 equation."
+          }
+        ],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "low": {
+              "extension": [],
+              "code": "mL/min/{1.73_m2}",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mL/min/1.73m2",
+              "value": 60
+            },
+            "text": ">=60"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mL/min/{1.73_m2}",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mL/min/1.73m2",
+          "value": 96
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-4009c971be4d97fcd4543a08558bd413",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Potassium"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-ZD4718655/Chemistry/Potassium/2"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-02-10T21:07:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 5
+            },
+            "low": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 3.5
+            },
+            "text": "3.5 - 5.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 4.4
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-50450c2d547f4b3dc4eec33a0798d562",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "LDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-NH9005485/Chemistry/LDL Cholesterol/6"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-09T18:58:00.000Z",
+        "note": [
+          {
+            "extension": [],
+            "text": "Calculated (Friedewald)."
+          }
+        ],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 3.5
+            },
+            "text": "<3.50"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 2.2
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-52df9626ec9cc5f6a66f2459641d358b",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "eGFR"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-NH9005485/Chemistry/eGFR/1"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-09T18:58:00.000Z",
+        "note": [
+          {
+            "extension": [],
+            "text": "Calculated with the CKD-EPI 2021 equation."
+          }
+        ],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "low": {
+              "extension": [],
+              "code": "mL/min/{1.73_m2}",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mL/min/1.73m2",
+              "value": 60
+            },
+            "text": ">=60"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mL/min/{1.73_m2}",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mL/min/1.73m2",
+          "value": 93
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-53fb07c0f09f6c1e6fb1092b8e8cc359",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Triglycerides"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2025-EM4004122/Chemistry/Triglycerides/4"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2025-08-19T21:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 1.7
+            },
+            "text": "<1.70"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 2.24
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-60b30ffb430fe055b3e92c9b8f513b66",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Non-HDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-ZD4718655/Chemistry/Non-HDL Cholesterol/7"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-02-10T21:07:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 4.2
+            },
+            "text": "<4.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 4.07
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-65ca4e8dff86b50873b1cd068d2d462b",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "HDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-NH9005485/Chemistry/HDL Cholesterol/5"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-09T18:58:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "low": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 1
+            },
+            "text": ">=1.00"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 1.12
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-6a60529c9fa1da31ebd29a5ad9cb0840",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Chol/HDL Ratio"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-ZD4718655/Chemistry/Chol/HDL Ratio/8"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-02-10T21:07:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "value": 5
+            },
+            "text": "<5.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "value": 4.8
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-7465774735d0ced3011d5924b41f0162",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "eGFR"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2025-EM4004122/Chemistry/eGFR/1"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2025-08-19T21:40:00.000Z",
+        "note": [
+          {
+            "extension": [],
+            "text": "Calculated with the CKD-EPI 2021 equation."
+          }
+        ],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "low": {
+              "extension": [],
+              "code": "mL/min/{1.73_m2}",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mL/min/1.73m2",
+              "value": 60
+            },
+            "text": ">=60"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mL/min/{1.73_m2}",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mL/min/1.73m2",
+          "value": 99
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-7989dda286b105547737ba27d7039abb",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "HDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-GR6125563/Chemistry/HDL Cholesterol/5"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-11T19:04:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "low": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 1
+            },
+            "text": ">=1.00"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 1.1
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-7f0b3dd4736d12941827ddc90c89c0e3",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-ZD4718655/Chemistry/Cholesterol/3"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-02-10T21:07:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 5.2
+            },
+            "text": "<5.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 5.13
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-86c078eab77a7e6842c60006a8e4dedf",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Triglycerides"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-ZD4718655/Chemistry/Triglycerides/4"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2026-02-10T21:07:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 1.7
+            },
+            "text": "<1.70"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 1.92
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-89ba6c3958762b80046fc8a0549b3655",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Creatinine"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-ZD4718655/Chemistry/Creatinine/0"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-02-10T21:07:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "umol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "umol/L",
+              "value": 115
+            },
+            "low": {
+              "extension": [],
+              "code": "umol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "umol/L",
+              "value": 60
+            },
+            "text": "60 - 115"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "umol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "umol/L",
+          "value": 86
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-8ba7ff20dc06317a7eb08e30efa098cf",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Chol/HDL Ratio"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-GR6125563/Chemistry/Chol/HDL Ratio/8"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-11T19:04:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "value": 5
+            },
+            "text": "<5.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "value": 4
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-8d96493057197be89e5a819b4d517d0b",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Non-HDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-GR6125563/Chemistry/Non-HDL Cholesterol/7"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-11T19:04:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 4.2
+            },
+            "text": "<4.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 3.34
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-94be88c1736dc7c4e6517ce08c277263",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Non-HDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-NH9005485/Chemistry/Non-HDL Cholesterol/7"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-09T18:58:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 4.2
+            },
+            "text": "<4.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 2.87
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a649ba43980f54a8e1d0825eae468fbb",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "LDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-ZD4718655/Chemistry/LDL Cholesterol/6"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-02-10T21:07:00.000Z",
+        "note": [
+          {
+            "extension": [],
+            "text": "Calculated (Friedewald)."
+          }
+        ],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 3.5
+            },
+            "text": "<3.50"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 3.2
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a82304a9b21468c2745961251dfb8b8b",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Chol/HDL Ratio"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-NH9005485/Chemistry/Chol/HDL Ratio/8"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-09T18:58:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "value": 5
+            },
+            "text": "<5.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "value": 3.6
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a8647525abd5c45fb1c966b4dac5bc6a",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Creatinine"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-NH9005485/Chemistry/Creatinine/0"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-09T18:58:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "umol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "umol/L",
+              "value": 115
+            },
+            "low": {
+              "extension": [],
+              "code": "umol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "umol/L",
+              "value": 60
+            },
+            "text": "60 - 115"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "umol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "umol/L",
+          "value": 88
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-b1170e053e83b489ab4d4351b17cd59e",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-GR6125563/Chemistry/Cholesterol/3"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-11T19:04:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 5.2
+            },
+            "text": "<5.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 4.44
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-b9814bd7274613927b6581cb9f7214b9",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "LDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2025-EM4004122/Chemistry/LDL Cholesterol/6"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2025-08-19T21:40:00.000Z",
+        "note": [
+          {
+            "extension": [],
+            "text": "Calculated (Friedewald)."
+          }
+        ],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 3.5
+            },
+            "text": "<3.50"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 4.1
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-bad4d37a2a9a30a1c08aa6fed2c7201a",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-NH9005485/Chemistry/Cholesterol/3"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-09T18:58:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 5.2
+            },
+            "text": "<5.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 3.99
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-c76eaa133d8facfa22cbdb739747b32d",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2025-EM4004122/Chemistry/Cholesterol/3"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2025-08-19T21:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 5.2
+            },
+            "text": "<5.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 6.14
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-cb908402a172c3a7285594e204c1bf4a",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Chol/HDL Ratio"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2025-EM4004122/Chemistry/Chol/HDL Ratio/8"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2025-08-19T21:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "value": 5
+            },
+            "text": "<5.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "value": 6
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-ce1fe4fb36b4aed9aa3d242c648604e6",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Potassium"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-GR6125563/Chemistry/Potassium/2"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-11T19:04:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 5
+            },
+            "low": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 3.5
+            },
+            "text": "3.5 - 5.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 4.6
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-d5c147fd9fde9dc9ec43a7b59249e1de",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Triglycerides"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-GR6125563/Chemistry/Triglycerides/4"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-11T19:04:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 1.7
+            },
+            "text": "<1.70"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 1.62
+        },
+        "effectiveDateTime": "2026-05-11T11:51:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-d8d0039c9e5d031bbf3bf573ac5d6a50",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Non-HDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2025-EM4004122/Chemistry/Non-HDL Cholesterol/7"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2025-08-19T21:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 4.2
+            },
+            "text": "<4.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 5.12
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-dab069244908d6258cfa3a948458cb3e",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Potassium"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-NH9005485/Chemistry/Potassium/2"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-09T18:58:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 5
+            },
+            "low": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 3.5
+            },
+            "text": "3.5 - 5.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 4.5
+        },
+        "effectiveDateTime": "2026-08-09T11:33:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-db8213b59bde66fe87a09e3006a06bef",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Creatinine"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2025-EM4004122/Chemistry/Creatinine/0"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2025-08-19T21:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "umol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "umol/L",
+              "value": 115
+            },
+            "low": {
+              "extension": [],
+              "code": "umol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "umol/L",
+              "value": 60
+            },
+            "text": "60 - 115"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "umol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "umol/L",
+          "value": 84
+        },
+        "effectiveDateTime": "2025-08-19T12:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-f68c2f9e9c2497b52fd96b64c5e1b10a",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry · Lipid Assessment"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "HDL Cholesterol"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-ZD4718655/Chemistry/HDL Cholesterol/5"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-02-10T21:07:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "low": {
+              "extension": [],
+              "code": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "mmol/L",
+              "value": 1
+            },
+            "text": ">=1.00"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          },
+          "reference": "Patient/wf-4ef29cda5e75dd2dbd7683dead05550c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "mmol/L",
+          "value": 1.06
+        },
+        "effectiveDateTime": "2026-02-10T12:47:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-4ef29cda5e75dd2dbd7683dead05550c",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-06897530f238966097077906dbabb401"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "address": [
+          {
+            "extension": [],
+            "city": "Kingston",
+            "line": [
+              "48 Sydenham St"
+            ],
+            "postalCode": "K7M 5B1",
+            "state": "ON"
+          }
+        ],
+        "communication": [],
+        "contact": [],
+        "generalPractitioner": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "c95b0e27-1d4a-4f83-b6e2-08a7f3d15c49"
+          }
+        ],
+        "link": [],
+        "name": [
+          {
+            "extension": [],
+            "family": "Hartman",
+            "given": [
+              "Beau"
+            ],
+            "prefix": [],
+            "suffix": [],
+            "text": "Beau Hartman"
+          }
+        ],
+        "photo": [],
+        "telecom": [
+          {
+            "extension": [],
+            "system": "phone",
+            "value": "6135550143"
+          },
+          {
+            "extension": [],
+            "system": "email",
+            "value": "beau.hartman@example.com"
+          }
+        ],
+        "resourceType": "Patient"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-089f47fca54a8bdf35ddecfb67ba7204",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+            "value": "DR S BHATT"
+          }
+        ],
+        "name": [
+          {
+            "extension": [],
+            "family": "BHATT",
+            "given": [
+              "S"
+            ],
+            "prefix": [
+              "DR"
+            ],
+            "suffix": [],
+            "text": "DR S BHATT"
+          }
+        ],
+        "telecom": [],
+        "address": [],
+        "photo": [],
+        "qualification": [],
+        "communication": [],
+        "resourceType": "Practitioner"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a88e7ab13257db5a7a42dcb2ea77622f",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+            "value": "BHATT DR. SUNITA"
+          }
+        ],
+        "name": [
+          {
+            "extension": [],
+            "family": "BHATT",
+            "given": [
+              "SUNITA"
+            ],
+            "prefix": [
+              "DR."
+            ],
+            "suffix": [],
+            "text": "BHATT DR. SUNITA"
+          }
+        ],
+        "telecom": [],
+        "address": [],
+        "photo": [],
+        "qualification": [],
+        "communication": [],
+        "resourceType": "Practitioner"
+      }
+    }
+  ]
+}

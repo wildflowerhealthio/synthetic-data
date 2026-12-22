@@ -1,0 +1,39 @@
+{
+  "id": "wf-4c5c5e98e1f1d38002c1de396ad584cb",
+  "meta": {
+    "profile": [],
+    "security": [],
+    "tag": [],
+    "source": "DocumentReference/wf-63eba50b0c99aaf3418df93e48de1f6e"
+  },
+  "contained": [],
+  "extension": [],
+  "modifierExtension": [],
+  "identifier": [
+    {
+      "extension": [],
+      "system": "https://rexall-prd-tunnel.letsbewell.ca/enduser/health/v1/fhir/stu3/Practitioner",
+      "value": "2b03a4d3-319b-47a0-89ed-dc9dc9611f6f"
+    }
+  ],
+  "name": [
+    {
+      "extension": [],
+      "family": "OKAFOR",
+      "given": [
+        "N"
+      ],
+      "prefix": [
+        "DR"
+      ],
+      "suffix": [],
+      "text": "DR N OKAFOR"
+    }
+  ],
+  "telecom": [],
+  "address": [],
+  "photo": [],
+  "qualification": [],
+  "communication": [],
+  "resourceType": "Practitioner"
+}

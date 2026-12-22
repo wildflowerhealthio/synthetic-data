@@ -1,0 +1,39 @@
+{
+  "id": "wf-bb955de18c15c4cb556266acce151ae8",
+  "meta": {
+    "profile": [],
+    "security": [],
+    "tag": [],
+    "source": "DocumentReference/wf-63eba50b0c99aaf3418df93e48de1f6e"
+  },
+  "contained": [],
+  "extension": [],
+  "modifierExtension": [],
+  "identifier": [
+    {
+      "extension": [],
+      "system": "https://rexall-prd-tunnel.letsbewell.ca/enduser/health/v1/fhir/stu3/Practitioner",
+      "value": "b9999489-0975-4a13-a030-f49dd4b7492e"
+    }
+  ],
+  "name": [
+    {
+      "extension": [],
+      "family": "TREMBLAY",
+      "given": [
+        "M"
+      ],
+      "prefix": [
+        "DR"
+      ],
+      "suffix": [],
+      "text": "DR M TREMBLAY"
+    }
+  ],
+  "telecom": [],
+  "address": [],
+  "photo": [],
+  "qualification": [],
+  "communication": [],
+  "resourceType": "Practitioner"
+}

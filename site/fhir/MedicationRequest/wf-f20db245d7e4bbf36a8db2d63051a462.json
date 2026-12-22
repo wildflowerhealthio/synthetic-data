@@ -64,9 +64,10 @@
     "display": "DR S BHATT",
     "identifier": {
       "extension": [],
-      "system": "https://wildflowerhealth.io/fhir/identifier/practitioner-name",
+      "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
       "value": "DR S BHATT"
     },
+    "reference": "Practitioner/wf-089f47fca54a8bdf35ddecfb67ba7204",
     "type": "Practitioner"
   },
   "reasonCode": [],

@@ -29,6 +29,9 @@ importers:
       '@wildflowerhealthio/importer-fundamentals':
         specifier: link:wildflower/slices/importer/importer-fundamentals
         version: link:wildflower/slices/importer/importer-fundamentals
+      '@wildflowerhealthio/lifelabs-pdf-importer-core':
+        specifier: link:wildflower/slices/importer/lifelabs-pdf-importer-core
+        version: link:wildflower/slices/importer/lifelabs-pdf-importer-core
       '@wildflowerhealthio/synthetic-data-core-js':
         specifier: link:wildflower/apps/synthetic-data/synthetic-data-core-js
         version: link:wildflower/apps/synthetic-data/synthetic-data-core-js

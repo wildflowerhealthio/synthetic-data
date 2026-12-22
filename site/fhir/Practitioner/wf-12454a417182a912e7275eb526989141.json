@@ -1,0 +1,39 @@
+{
+  "id": "wf-12454a417182a912e7275eb526989141",
+  "meta": {
+    "profile": [],
+    "security": [],
+    "tag": [],
+    "source": "DocumentReference/wf-f40dff88ce73492eb417a5a8862804d7"
+  },
+  "contained": [],
+  "extension": [],
+  "modifierExtension": [],
+  "identifier": [
+    {
+      "extension": [],
+      "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+      "value": "DR L MORIN"
+    }
+  ],
+  "name": [
+    {
+      "extension": [],
+      "family": "MORIN",
+      "given": [
+        "L"
+      ],
+      "prefix": [
+        "DR"
+      ],
+      "suffix": [],
+      "text": "DR L MORIN"
+    }
+  ],
+  "telecom": [],
+  "address": [],
+  "photo": [],
+  "qualification": [],
+  "communication": [],
+  "resourceType": "Practitioner"
+}
