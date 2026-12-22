@@ -1,0 +1,6384 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "id": "wf-317107d1ebda2010889697cdf16d7d6f",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/lab-number",
+            "value": "2026-JZ5345384"
+          }
+        ],
+        "basedOn": [],
+        "status": "final",
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "LAB",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "11502-2",
+              "display": "Laboratory report",
+              "system": "http://loinc.org/"
+            }
+          ],
+          "text": "Hematology, Chemistry"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "issued": "2026-05-23T20:40:00.000Z",
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "resultsInterpreter": [
+          {
+            "extension": [],
+            "display": "MORIN DR. LUCIE",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "MORIN DR. LUCIE"
+            },
+            "reference": "Practitioner/wf-0ba42494b0f0707bd70f7fb601fabf8c",
+            "type": "Practitioner"
+          },
+          {
+            "extension": [],
+            "display": "BHATT DR. SUNITA",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "BHATT DR. SUNITA"
+            },
+            "reference": "Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f",
+            "type": "Practitioner"
+          }
+        ],
+        "specimen": [],
+        "result": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Hematology/WBC/0"
+            },
+            "reference": "Observation/wf-35f29ba08c0e486f23a62500f94cc7c2",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Hematology/RBC/1"
+            },
+            "reference": "Observation/wf-ed5f084166c08edf7c5bf1f44667fe52",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Hematology/Hemoglobin/2"
+            },
+            "reference": "Observation/wf-26b4e42e13baeee87cd222d666e92b2b",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Hematology/Hematocrit/3"
+            },
+            "reference": "Observation/wf-512baa24bc91618ddd350e3c19c62732",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Hematology/MCV/4"
+            },
+            "reference": "Observation/wf-c50d95157e5cce0368a75e821fec2a2e",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Hematology/MCH/5"
+            },
+            "reference": "Observation/wf-287236152576bff6ef3a1d81db1a055b",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Hematology/MCHC/6"
+            },
+            "reference": "Observation/wf-541dc71e54fea969677001d50f8e0c86",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Hematology/RDW/7"
+            },
+            "reference": "Observation/wf-3ce2ca11ae31800b9c6687c50423b1fa",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Hematology/Platelet Count/8"
+            },
+            "reference": "Observation/wf-9e90e2d1a1594425007dc9490c22ede6",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-JZ5345384/Chemistry/Ferritin/9"
+            },
+            "reference": "Observation/wf-08763a9c5edf692c2551476098849cd5",
+            "type": "Observation"
+          }
+        ],
+        "imagingStudy": [],
+        "media": [],
+        "conclusionCode": [],
+        "presentedForm": [],
+        "resourceType": "DiagnosticReport"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-40af2820cd85c8043887bd789488f8eb",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/lab-number",
+            "value": "2026-BC6008346"
+          }
+        ],
+        "basedOn": [],
+        "status": "final",
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "LAB",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "11502-2",
+              "display": "Laboratory report",
+              "system": "http://loinc.org/"
+            }
+          ],
+          "text": "Hematology, Chemistry"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "issued": "2026-09-26T18:45:00.000Z",
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "resultsInterpreter": [
+          {
+            "extension": [],
+            "display": "MORIN DR. LUCIE",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "MORIN DR. LUCIE"
+            },
+            "reference": "Practitioner/wf-0ba42494b0f0707bd70f7fb601fabf8c",
+            "type": "Practitioner"
+          },
+          {
+            "extension": [],
+            "display": "BHATT DR. SUNITA",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "BHATT DR. SUNITA"
+            },
+            "reference": "Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f",
+            "type": "Practitioner"
+          }
+        ],
+        "specimen": [],
+        "result": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Hematology/WBC/0"
+            },
+            "reference": "Observation/wf-339883d49f91d47bc40aac7e12557a8e",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Hematology/RBC/1"
+            },
+            "reference": "Observation/wf-855757218f9a5ee3647e5bf742fcf3b6",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Hematology/Hemoglobin/2"
+            },
+            "reference": "Observation/wf-53a82f49cc8f1ba0a441d24c01b20a83",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Hematology/Hematocrit/3"
+            },
+            "reference": "Observation/wf-06f3d70a557d7955ebaed488cad0dbba",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Hematology/MCV/4"
+            },
+            "reference": "Observation/wf-15702bc0ecf6353f8f51a8a6e7369fda",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Hematology/MCH/5"
+            },
+            "reference": "Observation/wf-4a3534c10b13d5ead0618fa67af5433f",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Hematology/MCHC/6"
+            },
+            "reference": "Observation/wf-24ad5ea3ba3676a5dfc32767c6e28af2",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Hematology/RDW/7"
+            },
+            "reference": "Observation/wf-3a3a8931ed1dc897e9e8520816cb04b6",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Hematology/Platelet Count/8"
+            },
+            "reference": "Observation/wf-b43a229e54070c7df0bdb44e1a196c36",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-BC6008346/Chemistry/Ferritin/9"
+            },
+            "reference": "Observation/wf-dc84e8fda89d7e188a1f813c4afb0dc1",
+            "type": "Observation"
+          }
+        ],
+        "imagingStudy": [],
+        "media": [],
+        "conclusionCode": [],
+        "presentedForm": [],
+        "resourceType": "DiagnosticReport"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-c7d02d696bc7fe58cdad52fb0575704f",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/lab-number",
+            "value": "2026-IH2611072"
+          }
+        ],
+        "basedOn": [],
+        "status": "final",
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "LAB",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "11502-2",
+              "display": "Laboratory report",
+              "system": "http://loinc.org/"
+            }
+          ],
+          "text": "Hematology, Chemistry"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "issued": "2026-08-22T23:05:00.000Z",
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "resultsInterpreter": [
+          {
+            "extension": [],
+            "display": "MORIN DR. LUCIE",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "MORIN DR. LUCIE"
+            },
+            "reference": "Practitioner/wf-0ba42494b0f0707bd70f7fb601fabf8c",
+            "type": "Practitioner"
+          },
+          {
+            "extension": [],
+            "display": "BHATT DR. SUNITA",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "BHATT DR. SUNITA"
+            },
+            "reference": "Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f",
+            "type": "Practitioner"
+          }
+        ],
+        "specimen": [],
+        "result": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Hematology/WBC/0"
+            },
+            "reference": "Observation/wf-d49040217c0267affd89d2fceca3262a",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Hematology/RBC/1"
+            },
+            "reference": "Observation/wf-8bfcacc256b4ae1fab6a1ff2ae1a841a",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Hematology/Hemoglobin/2"
+            },
+            "reference": "Observation/wf-197af211a6c88040e883a8a823a092d3",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Hematology/Hematocrit/3"
+            },
+            "reference": "Observation/wf-2a531177136e0ff5e5794d511bd8316a",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Hematology/MCV/4"
+            },
+            "reference": "Observation/wf-ba30399186524243b4edbe0330861026",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Hematology/MCH/5"
+            },
+            "reference": "Observation/wf-1d94da912d6c3436c6850d033a907183",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Hematology/MCHC/6"
+            },
+            "reference": "Observation/wf-a8514002da2c7d610a2eac2d4ed8e726",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Hematology/RDW/7"
+            },
+            "reference": "Observation/wf-32056e8db626f44b764a95c0f77ab382",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Hematology/Platelet Count/8"
+            },
+            "reference": "Observation/wf-a248d9f11652203da1dd7adc5c30642e",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-IH2611072/Chemistry/Ferritin/9"
+            },
+            "reference": "Observation/wf-1d679a5c700377dc448be4464ba7764d",
+            "type": "Observation"
+          }
+        ],
+        "imagingStudy": [],
+        "media": [],
+        "conclusionCode": [],
+        "presentedForm": [],
+        "resourceType": "DiagnosticReport"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-d20616950c79df02b7ed63458df9f74d",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/lab-number",
+            "value": "2026-QQ5564714"
+          }
+        ],
+        "basedOn": [],
+        "status": "final",
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "LAB",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "11502-2",
+              "display": "Laboratory report",
+              "system": "http://loinc.org/"
+            }
+          ],
+          "text": "Hematology, Chemistry"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "issued": "2026-07-20T18:50:00.000Z",
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "resultsInterpreter": [
+          {
+            "extension": [],
+            "display": "MORIN DR. LUCIE",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "MORIN DR. LUCIE"
+            },
+            "reference": "Practitioner/wf-0ba42494b0f0707bd70f7fb601fabf8c",
+            "type": "Practitioner"
+          },
+          {
+            "extension": [],
+            "display": "BHATT DR. SUNITA",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "BHATT DR. SUNITA"
+            },
+            "reference": "Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f",
+            "type": "Practitioner"
+          }
+        ],
+        "specimen": [],
+        "result": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Hematology/WBC/0"
+            },
+            "reference": "Observation/wf-9e96d1f4ad70ec0dfd38a602a2faa2e4",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Hematology/RBC/1"
+            },
+            "reference": "Observation/wf-f0b684feebf98e1d9af6b9643ca483d4",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Hematology/Hemoglobin/2"
+            },
+            "reference": "Observation/wf-15e9d066a9e013b299d2600fccdcc761",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Hematology/Hematocrit/3"
+            },
+            "reference": "Observation/wf-11eb587895b2f0272efee3962037b4c8",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Hematology/MCV/4"
+            },
+            "reference": "Observation/wf-9245f24ecb9b95cd76b823eb0e84bfe4",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Hematology/MCH/5"
+            },
+            "reference": "Observation/wf-7463874f4befc85c95746eea8ee9fab5",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Hematology/MCHC/6"
+            },
+            "reference": "Observation/wf-010991f29cfcd30f31d88d88f4446f58",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Hematology/RDW/7"
+            },
+            "reference": "Observation/wf-dfdb7aedc8f2f7c19161cb941cfde284",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Hematology/Platelet Count/8"
+            },
+            "reference": "Observation/wf-1a895a921367c92733072b55e22bbadc",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-QQ5564714/Chemistry/Ferritin/9"
+            },
+            "reference": "Observation/wf-0eda20c90a6526ce8ec56ab4126f2573",
+            "type": "Observation"
+          }
+        ],
+        "imagingStudy": [],
+        "media": [],
+        "conclusionCode": [],
+        "presentedForm": [],
+        "resourceType": "DiagnosticReport"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-d24d0814c49d3d58410f13c2a05ec1e7",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/lab-number",
+            "value": "2026-LM8800559"
+          }
+        ],
+        "basedOn": [],
+        "status": "final",
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "LAB",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "11502-2",
+              "display": "Laboratory report",
+              "system": "http://loinc.org/"
+            }
+          ],
+          "text": "Hematology, Chemistry"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "issued": "2026-09-06T21:42:00.000Z",
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "resultsInterpreter": [
+          {
+            "extension": [],
+            "display": "MORIN DR. LUCIE",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "MORIN DR. LUCIE"
+            },
+            "reference": "Practitioner/wf-0ba42494b0f0707bd70f7fb601fabf8c",
+            "type": "Practitioner"
+          },
+          {
+            "extension": [],
+            "display": "BHATT DR. SUNITA",
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+              "value": "BHATT DR. SUNITA"
+            },
+            "reference": "Practitioner/wf-a88e7ab13257db5a7a42dcb2ea77622f",
+            "type": "Practitioner"
+          }
+        ],
+        "specimen": [],
+        "result": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Hematology/WBC/0"
+            },
+            "reference": "Observation/wf-d833949d61efd4c73827f4e5c53d8fba",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Hematology/RBC/1"
+            },
+            "reference": "Observation/wf-e3f08140b0449ed73b9f41ddfb6d0d6a",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Hematology/Hemoglobin/2"
+            },
+            "reference": "Observation/wf-66011d620ad7cdc0ec687bafc3c3bbab",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Hematology/Hematocrit/3"
+            },
+            "reference": "Observation/wf-76d93cc7777d5d754ccb671576a0b7b2",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Hematology/MCV/4"
+            },
+            "reference": "Observation/wf-ca1ffc8bfc9e1fcb46b42539dcc7e9b6",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Hematology/MCH/5"
+            },
+            "reference": "Observation/wf-ce924d8c904da44e431b543949d12f73",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Hematology/MCHC/6"
+            },
+            "reference": "Observation/wf-113a9c4bd34e0971a66dbd11413e83ee",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Hematology/RDW/7"
+            },
+            "reference": "Observation/wf-a002c30cad7094839bb917a93314daf2",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Hematology/Platelet Count/8"
+            },
+            "reference": "Observation/wf-e57a99a13836b6e5bd868acbaabd4aee",
+            "type": "Observation"
+          },
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+              "value": "2026-LM8800559/Chemistry/Ferritin/9"
+            },
+            "reference": "Observation/wf-2b454e4512d51954a2e49b062591a13d",
+            "type": "Observation"
+          }
+        ],
+        "imagingStudy": [],
+        "media": [],
+        "conclusionCode": [],
+        "presentedForm": [],
+        "resourceType": "DiagnosticReport"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-f40dff88ce73492eb417a5a8862804d7",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [],
+        "status": "current",
+        "type": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "har-archive",
+              "system": "https://wildflowerhealth.io/fhir/CodeSystem/web-trace"
+            }
+          ]
+        },
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "har-archive",
+                "system": "https://wildflowerhealth.io/fhir/CodeSystem/web-trace"
+              }
+            ]
+          }
+        ],
+        "author": [],
+        "relatesTo": [],
+        "description": "HAR archive: fern-ashford-shoppers.har",
+        "securityLabel": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "raw",
+                "system": "https://wildflowerhealth.io/fhir/CodeSystem/web-trace-redaction"
+              }
+            ]
+          }
+        ],
+        "content": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "attachment": {
+              "extension": [],
+              "contentType": "application/json",
+              "url": "har/fern-ashford-shoppers.har",
+              "hash": "qpgXN8gLgCXtJjSWLHhRrs/qxT8Bip0rhiVEsqaNp5I=",
+              "size": 17573,
+              "title": "fern-ashford-shoppers.har"
+            }
+          }
+        ],
+        "resourceType": "DocumentReference"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-0f924fa9adc78bd7db16109502b26908",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-f40dff88ce73492eb417a5a8862804d7"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "ca735ceb-628d-4650-ba81-404790e56c9d"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "01987135",
+              "display": "Ferrous Sulfate 300mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Ferrous Sulfate"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "c150c506-5b2f-48d8-9a3e-2e1a5c4af160"
+            },
+            "reference": "MedicationRequest/wf-25f6d5c45ff513875aebdd95dcae16ee",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 30
+        },
+        "whenHandedOver": "2026-05-26T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-42eba356737a3e24624f7818653b1f4b",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-f40dff88ce73492eb417a5a8862804d7"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "f2e77d87-500f-4682-937d-ba601fa06d73"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "01987135",
+              "display": "Ferrous Sulfate 300mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Ferrous Sulfate"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "c150c506-5b2f-48d8-9a3e-2e1a5c4af160"
+            },
+            "reference": "MedicationRequest/wf-25f6d5c45ff513875aebdd95dcae16ee",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 30
+        },
+        "whenHandedOver": "2026-06-25T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-733139e3010d8257be79a1429a172bf4",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-f40dff88ce73492eb417a5a8862804d7"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "ae8c8a5f-8fee-47f5-a19e-c7b259839fb9"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "01987135",
+              "display": "Ferrous Sulfate 300mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Ferrous Sulfate"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "c150c506-5b2f-48d8-9a3e-2e1a5c4af160"
+            },
+            "reference": "MedicationRequest/wf-25f6d5c45ff513875aebdd95dcae16ee",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 30
+        },
+        "whenHandedOver": "2026-09-07T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-810553d23ea29eb632e173a74f02e66d",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-f40dff88ce73492eb417a5a8862804d7"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/dispense-id",
+            "value": "efaaf70d-bdee-4cc0-96d5-858669650ad1"
+          }
+        ],
+        "partOf": [],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "01987135",
+              "display": "Ferrous Sulfate 300mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Ferrous Sulfate"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "performer": [],
+        "location": {
+          "extension": [],
+          "display": "Shoppers Drug Mart #1238",
+          "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+        },
+        "authorizingPrescription": [
+          {
+            "extension": [],
+            "identifier": {
+              "extension": [],
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+              "value": "c150c506-5b2f-48d8-9a3e-2e1a5c4af160"
+            },
+            "reference": "MedicationRequest/wf-25f6d5c45ff513875aebdd95dcae16ee",
+            "type": "MedicationRequest"
+          }
+        ],
+        "quantity": {
+          "extension": [],
+          "value": 30
+        },
+        "whenHandedOver": "2026-07-25T00:00:00.000Z",
+        "receiver": [],
+        "note": [],
+        "dosageInstruction": [],
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationDispense"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-25f6d5c45ff513875aebdd95dcae16ee",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-f40dff88ce73492eb417a5a8862804d7"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-id",
+            "value": "c150c506-5b2f-48d8-9a3e-2e1a5c4af160"
+          },
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/prescription-number",
+            "value": "6353062"
+          }
+        ],
+        "status": "active",
+        "statusReason": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "READY_FOR_REFILL",
+              "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/CodeSystem/prescription-status-type"
+            }
+          ],
+          "text": "Ready for refill"
+        },
+        "intent": "order",
+        "category": [],
+        "medicationCodeableConcept": {
+          "extension": [],
+          "coding": [
+            {
+              "extension": [],
+              "code": "01987135",
+              "display": "Ferrous Sulfate 300mg",
+              "system": "http://hl7.org/fhir/NamingSystem/ca-hc-din"
+            }
+          ],
+          "text": "Ferrous Sulfate"
+        },
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "supportingInformation": [],
+        "authoredOn": "2026-09-07T00:00:00.000Z",
+        "requester": {
+          "extension": [],
+          "display": "DR L MORIN",
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+            "value": "DR L MORIN"
+          },
+          "reference": "Practitioner/wf-12454a417182a912e7275eb526989141",
+          "type": "Practitioner"
+        },
+        "reasonCode": [],
+        "reasonReference": [],
+        "instantiatesCanonical": [],
+        "instantiatesUri": [],
+        "basedOn": [],
+        "insurance": [],
+        "note": [
+          {
+            "extension": [],
+            "text": "Request a refill and we will let you know when it is ready"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "text": "TAKE 1 TABLET (=300MG) BY MOUTH ONCE DAILY WITH FOOD",
+            "additionalInstruction": [],
+            "doseAndRate": []
+          }
+        ],
+        "dispenseRequest": {
+          "extension": [],
+          "modifierExtension": [],
+          "validityPeriod": {
+            "extension": [],
+            "end": "2026-10-07T00:00:00.000Z",
+            "start": "2026-09-07T00:00:00.000Z"
+          },
+          "numberOfRepeatsAllowed": 2,
+          "quantity": {
+            "extension": [],
+            "value": 30
+          },
+          "expectedSupplyDuration": {
+            "extension": [],
+            "code": "d",
+            "system": "http://unitsofmeasure.org",
+            "unit": "day",
+            "value": 30
+          },
+          "performer": {
+            "extension": [],
+            "display": "Shoppers Drug Mart (store 1238)",
+            "reference": "https://www.shoppersdrugmart.ca/store-locator/store/1238"
+          }
+        },
+        "detectedIssue": [],
+        "eventHistory": [],
+        "resourceType": "MedicationRequest"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-010991f29cfcd30f31d88d88f4446f58",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCHC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Hematology/MCHC/6"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 360
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 305
+            },
+            "text": "305 - 360"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 324
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-06f3d70a557d7955ebaed488cad0dbba",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hematocrit"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Hematology/Hematocrit/3"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.46
+            },
+            "low": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.35
+            },
+            "text": "0.350 - 0.460"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "L/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "L/L",
+          "value": 0.388
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-08763a9c5edf692c2551476098849cd5",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Ferritin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Chemistry/Ferritin/9"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 247
+            },
+            "low": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 15
+            },
+            "text": "15 - 247"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "ug/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "ug/L",
+          "value": 6
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-0eda20c90a6526ce8ec56ab4126f2573",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Ferritin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Chemistry/Ferritin/9"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 247
+            },
+            "low": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 15
+            },
+            "text": "15 - 247"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "ug/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "ug/L",
+          "value": 19
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-113a9c4bd34e0971a66dbd11413e83ee",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCHC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Hematology/MCHC/6"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 360
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 305
+            },
+            "text": "305 - 360"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 328
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-11eb587895b2f0272efee3962037b4c8",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hematocrit"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Hematology/Hematocrit/3"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.46
+            },
+            "low": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.35
+            },
+            "text": "0.350 - 0.460"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "L/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "L/L",
+          "value": 0.346
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-15702bc0ecf6353f8f51a8a6e7369fda",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCV"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Hematology/MCV/4"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 100
+            },
+            "low": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 80
+            },
+            "text": "80 - 100"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "fL",
+          "system": "http://unitsofmeasure.org",
+          "unit": "fL",
+          "value": 84
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-15e9d066a9e013b299d2600fccdcc761",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hemoglobin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Hematology/Hemoglobin/2"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 160
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 120
+            },
+            "text": "120 - 160"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 112
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-197af211a6c88040e883a8a823a092d3",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hemoglobin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Hematology/Hemoglobin/2"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 160
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 120
+            },
+            "text": "120 - 160"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 120
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-1a895a921367c92733072b55e22bbadc",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Platelet Count"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Hematology/Platelet Count/8"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 400
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 150
+            },
+            "text": "150 - 400"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 365
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-1d679a5c700377dc448be4464ba7764d",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Ferritin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Chemistry/Ferritin/9"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 247
+            },
+            "low": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 15
+            },
+            "text": "15 - 247"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "ug/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "ug/L",
+          "value": 33
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-1d94da912d6c3436c6850d033a907183",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCH"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Hematology/MCH/5"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 33
+            },
+            "low": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 27.5
+            },
+            "text": "27.5 - 33.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "pg",
+          "system": "http://unitsofmeasure.org",
+          "unit": "pg",
+          "value": 26.2
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-24ad5ea3ba3676a5dfc32767c6e28af2",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCHC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Hematology/MCHC/6"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 360
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 305
+            },
+            "text": "305 - 360"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 330
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-26b4e42e13baeee87cd222d666e92b2b",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hemoglobin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Hematology/Hemoglobin/2"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 160
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 120
+            },
+            "text": "120 - 160"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 98
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-287236152576bff6ef3a1d81db1a055b",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCH"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Hematology/MCH/5"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 33
+            },
+            "low": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 27.5
+            },
+            "text": "27.5 - 33.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "pg",
+          "system": "http://unitsofmeasure.org",
+          "unit": "pg",
+          "value": 22.3
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-2a531177136e0ff5e5794d511bd8316a",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hematocrit"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Hematology/Hematocrit/3"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.46
+            },
+            "low": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.35
+            },
+            "text": "0.350 - 0.460"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "L/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "L/L",
+          "value": 0.366
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-2b454e4512d51954a2e49b062591a13d",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Ferritin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Chemistry/Ferritin/9"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 247
+            },
+            "low": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 15
+            },
+            "text": "15 - 247"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "ug/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "ug/L",
+          "value": 32
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-32056e8db626f44b764a95c0f77ab382",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RDW"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Hematology/RDW/7"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 14.5
+            },
+            "low": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 11.5
+            },
+            "text": "11.5 - 14.5"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "%",
+          "system": "http://unitsofmeasure.org",
+          "unit": "%",
+          "value": 16.4
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-339883d49f91d47bc40aac7e12557a8e",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "WBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Hematology/WBC/0"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 11
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 4
+            },
+            "text": "4.0 - 11.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 6
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-35f29ba08c0e486f23a62500f94cc7c2",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "WBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Hematology/WBC/0"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 11
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 4
+            },
+            "text": "4.0 - 11.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 6.4
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-3a3a8931ed1dc897e9e8520816cb04b6",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RDW"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Hematology/RDW/7"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 14.5
+            },
+            "low": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 11.5
+            },
+            "text": "11.5 - 14.5"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "%",
+          "system": "http://unitsofmeasure.org",
+          "unit": "%",
+          "value": 14.2
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-3ce2ca11ae31800b9c6687c50423b1fa",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RDW"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Hematology/RDW/7"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 14.5
+            },
+            "low": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 11.5
+            },
+            "text": "11.5 - 14.5"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "%",
+          "system": "http://unitsofmeasure.org",
+          "unit": "%",
+          "value": 17.6
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-4a3534c10b13d5ead0618fa67af5433f",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCH"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Hematology/MCH/5"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 33
+            },
+            "low": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 27.5
+            },
+            "text": "27.5 - 33.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "pg",
+          "system": "http://unitsofmeasure.org",
+          "unit": "pg",
+          "value": 27.7
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-512baa24bc91618ddd350e3c19c62732",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hematocrit"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Hematology/Hematocrit/3"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.46
+            },
+            "low": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.35
+            },
+            "text": "0.350 - 0.460"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "L/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "L/L",
+          "value": 0.317
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-53a82f49cc8f1ba0a441d24c01b20a83",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hemoglobin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Hematology/Hemoglobin/2"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 160
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 120
+            },
+            "text": "120 - 160"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 128
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-541dc71e54fea969677001d50f8e0c86",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCHC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Hematology/MCHC/6"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 360
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 305
+            },
+            "text": "305 - 360"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 309
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-66011d620ad7cdc0ec687bafc3c3bbab",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hemoglobin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Hematology/Hemoglobin/2"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 160
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 120
+            },
+            "text": "120 - 160"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 120
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-7463874f4befc85c95746eea8ee9fab5",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCH"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Hematology/MCH/5"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 33
+            },
+            "low": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 27.5
+            },
+            "text": "27.5 - 33.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "pg",
+          "system": "http://unitsofmeasure.org",
+          "unit": "pg",
+          "value": 24.6
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-76d93cc7777d5d754ccb671576a0b7b2",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Hematocrit"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Hematology/Hematocrit/3"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.46
+            },
+            "low": {
+              "extension": [],
+              "code": "L/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "L/L",
+              "value": 0.35
+            },
+            "text": "0.350 - 0.460"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "L/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "L/L",
+          "value": 0.366
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-855757218f9a5ee3647e5bf742fcf3b6",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Hematology/RBC/1"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 5.2
+            },
+            "low": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 3.8
+            },
+            "text": "3.80 - 5.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*12/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E12/L",
+          "value": 4.62
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-8bfcacc256b4ae1fab6a1ff2ae1a841a",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Hematology/RBC/1"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 5.2
+            },
+            "low": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 3.8
+            },
+            "text": "3.80 - 5.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*12/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E12/L",
+          "value": 4.58
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-9245f24ecb9b95cd76b823eb0e84bfe4",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCV"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Hematology/MCV/4"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 100
+            },
+            "low": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 80
+            },
+            "text": "80 - 100"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "fL",
+          "system": "http://unitsofmeasure.org",
+          "unit": "fL",
+          "value": 76
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-9e90e2d1a1594425007dc9490c22ede6",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Platelet Count"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Hematology/Platelet Count/8"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 400
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 150
+            },
+            "text": "150 - 400"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 432
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-9e96d1f4ad70ec0dfd38a602a2faa2e4",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "WBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Hematology/WBC/0"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 11
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 4
+            },
+            "text": "4.0 - 11.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 6.1
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a002c30cad7094839bb917a93314daf2",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RDW"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Hematology/RDW/7"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 14.5
+            },
+            "low": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 11.5
+            },
+            "text": "11.5 - 14.5"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "%",
+          "system": "http://unitsofmeasure.org",
+          "unit": "%",
+          "value": 15.9
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a248d9f11652203da1dd7adc5c30642e",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Platelet Count"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Hematology/Platelet Count/8"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 400
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 150
+            },
+            "text": "150 - 400"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 318
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a8514002da2c7d610a2eac2d4ed8e726",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCHC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Hematology/MCHC/6"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 360
+            },
+            "low": {
+              "extension": [],
+              "code": "g/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "g/L",
+              "value": 305
+            },
+            "text": "305 - 360"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "g/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "g/L",
+          "value": 328
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-b43a229e54070c7df0bdb44e1a196c36",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Platelet Count"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Hematology/Platelet Count/8"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 400
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 150
+            },
+            "text": "150 - 400"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 296
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-ba30399186524243b4edbe0330861026",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCV"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Hematology/MCV/4"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 100
+            },
+            "low": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 80
+            },
+            "text": "80 - 100"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "fL",
+          "system": "http://unitsofmeasure.org",
+          "unit": "fL",
+          "value": 80
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-c50d95157e5cce0368a75e821fec2a2e",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCV"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Hematology/MCV/4"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 100
+            },
+            "low": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 80
+            },
+            "text": "80 - 100"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "fL",
+          "system": "http://unitsofmeasure.org",
+          "unit": "fL",
+          "value": 72
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-ca1ffc8bfc9e1fcb46b42539dcc7e9b6",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCV"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Hematology/MCV/4"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 100
+            },
+            "low": {
+              "extension": [],
+              "code": "fL",
+              "system": "http://unitsofmeasure.org",
+              "unit": "fL",
+              "value": 80
+            },
+            "text": "80 - 100"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "fL",
+          "system": "http://unitsofmeasure.org",
+          "unit": "fL",
+          "value": 80
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-ce924d8c904da44e431b543949d12f73",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "MCH"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Hematology/MCH/5"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "LO"
+          }
+        ],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 33
+            },
+            "low": {
+              "extension": [],
+              "code": "pg",
+              "system": "http://unitsofmeasure.org",
+              "unit": "pg",
+              "value": 27.5
+            },
+            "text": "27.5 - 33.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "pg",
+          "system": "http://unitsofmeasure.org",
+          "unit": "pg",
+          "value": 26.3
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-d49040217c0267affd89d2fceca3262a",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "WBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-IH2611072/Hematology/WBC/0"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-08-22T23:05:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 11
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 4
+            },
+            "text": "4.0 - 11.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 5.8
+        },
+        "effectiveDateTime": "2026-08-22T13:08:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-d833949d61efd4c73827f4e5c53d8fba",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "WBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Hematology/WBC/0"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 11
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 4
+            },
+            "text": "4.0 - 11.0"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 6.6
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-dc84e8fda89d7e188a1f813c4afb0dc1",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Chemistry"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Ferritin"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-BC6008346/Chemistry/Ferritin/9"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-26T18:45:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 247
+            },
+            "low": {
+              "extension": [],
+              "code": "ug/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "ug/L",
+              "value": 15
+            },
+            "text": "15 - 247"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "ug/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "ug/L",
+          "value": 45
+        },
+        "effectiveDateTime": "2026-09-26T13:23:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-dfdb7aedc8f2f7c19161cb941cfde284",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RDW"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Hematology/RDW/7"
+          }
+        ],
+        "interpretation": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ],
+            "text": "HI"
+          }
+        ],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 14.5
+            },
+            "low": {
+              "extension": [],
+              "code": "%",
+              "system": "http://unitsofmeasure.org",
+              "unit": "%",
+              "value": 11.5
+            },
+            "text": "11.5 - 14.5"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "%",
+          "system": "http://unitsofmeasure.org",
+          "unit": "%",
+          "value": 18.9
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-e3f08140b0449ed73b9f41ddfb6d0d6a",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Hematology/RBC/1"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 5.2
+            },
+            "low": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 3.8
+            },
+            "text": "3.80 - 5.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*12/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E12/L",
+          "value": 4.57
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-e57a99a13836b6e5bd868acbaabd4aee",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "Platelet Count"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-LM8800559/Hematology/Platelet Count/8"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-09-06T21:42:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 400
+            },
+            "low": {
+              "extension": [],
+              "code": "10*9/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E9/L",
+              "value": 150
+            },
+            "text": "150 - 400"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*9/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E9/L",
+          "value": 322
+        },
+        "effectiveDateTime": "2026-09-06T12:37:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-ed5f084166c08edf7c5bf1f44667fe52",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-JZ5345384/Hematology/RBC/1"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-05-23T20:40:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 5.2
+            },
+            "low": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 3.8
+            },
+            "text": "3.80 - 5.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*12/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E12/L",
+          "value": 4.4
+        },
+        "effectiveDateTime": "2026-05-23T11:24:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-f0b684feebf98e1d9af6b9643ca483d4",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "basedOn": [],
+        "category": [
+          {
+            "extension": [],
+            "coding": [
+              {
+                "extension": [],
+                "code": "laboratory",
+                "display": "Laboratory",
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+              }
+            ],
+            "text": "Hematology"
+          }
+        ],
+        "code": {
+          "extension": [],
+          "coding": [],
+          "text": "RBC"
+        },
+        "component": [],
+        "derivedFrom": [],
+        "focus": [],
+        "hasMember": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/observation",
+            "value": "2026-QQ5564714/Hematology/RBC/1"
+          }
+        ],
+        "interpretation": [],
+        "issued": "2026-07-20T18:50:00.000Z",
+        "note": [],
+        "partOf": [],
+        "performer": [
+          {
+            "extension": [],
+            "display": "Lab Lic. #5687 · 100 International Blvd., Toronto, Ontario, Canada M9W 6J6"
+          }
+        ],
+        "referenceRange": [
+          {
+            "extension": [],
+            "modifierExtension": [],
+            "appliesTo": [],
+            "high": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 5.2
+            },
+            "low": {
+              "extension": [],
+              "code": "10*12/L",
+              "system": "http://unitsofmeasure.org",
+              "unit": "x E12/L",
+              "value": 3.8
+            },
+            "text": "3.80 - 5.20"
+          }
+        ],
+        "status": "final",
+        "subject": {
+          "extension": [],
+          "identifier": {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          },
+          "reference": "Patient/wf-81f66c17277a52a17c4abf130839435c",
+          "type": "Patient"
+        },
+        "valueQuantity": {
+          "extension": [],
+          "code": "10*12/L",
+          "system": "http://unitsofmeasure.org",
+          "unit": "x E12/L",
+          "value": 4.55
+        },
+        "effectiveDateTime": "2026-07-20T13:02:00.000Z",
+        "resourceType": "Observation"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-81f66c17277a52a17c4abf130839435c",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-f40dff88ce73492eb417a5a8862804d7"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "address": [
+          {
+            "extension": [],
+            "city": "Kingston",
+            "line": [
+              "48 Sydenham St"
+            ],
+            "postalCode": "K7M 5B1",
+            "state": "ON"
+          }
+        ],
+        "communication": [],
+        "contact": [],
+        "generalPractitioner": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/patient-id",
+            "value": "1d7f4a86-e0b3-4c25-9f71-b3c2d8e6a015"
+          }
+        ],
+        "link": [],
+        "name": [
+          {
+            "extension": [],
+            "family": "Ashford",
+            "given": [
+              "Fern"
+            ],
+            "prefix": [],
+            "suffix": [],
+            "text": "Fern Ashford"
+          }
+        ],
+        "photo": [],
+        "telecom": [
+          {
+            "extension": [],
+            "system": "phone",
+            "value": "6135550142"
+          },
+          {
+            "extension": [],
+            "system": "email",
+            "value": "fern.ashford@example.com"
+          }
+        ],
+        "resourceType": "Patient"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-0ba42494b0f0707bd70f7fb601fabf8c",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+            "value": "MORIN DR. LUCIE"
+          }
+        ],
+        "name": [
+          {
+            "extension": [],
+            "family": "MORIN",
+            "given": [
+              "LUCIE"
+            ],
+            "prefix": [
+              "DR."
+            ],
+            "suffix": [],
+            "text": "MORIN DR. LUCIE"
+          }
+        ],
+        "telecom": [],
+        "address": [],
+        "photo": [],
+        "qualification": [],
+        "communication": [],
+        "resourceType": "Practitioner"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-12454a417182a912e7275eb526989141",
+        "meta": {
+          "profile": [],
+          "security": [],
+          "tag": [],
+          "source": "DocumentReference/wf-f40dff88ce73492eb417a5a8862804d7"
+        },
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+            "value": "DR L MORIN"
+          }
+        ],
+        "name": [
+          {
+            "extension": [],
+            "family": "MORIN",
+            "given": [
+              "L"
+            ],
+            "prefix": [
+              "DR"
+            ],
+            "suffix": [],
+            "text": "DR L MORIN"
+          }
+        ],
+        "telecom": [],
+        "address": [],
+        "photo": [],
+        "qualification": [],
+        "communication": [],
+        "resourceType": "Practitioner"
+      }
+    },
+    {
+      "resource": {
+        "id": "wf-a88e7ab13257db5a7a42dcb2ea77622f",
+        "contained": [],
+        "extension": [],
+        "modifierExtension": [],
+        "identifier": [
+          {
+            "extension": [],
+            "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
+            "value": "BHATT DR. SUNITA"
+          }
+        ],
+        "name": [
+          {
+            "extension": [],
+            "family": "BHATT",
+            "given": [
+              "SUNITA"
+            ],
+            "prefix": [
+              "DR."
+            ],
+            "suffix": [],
+            "text": "BHATT DR. SUNITA"
+          }
+        ],
+        "telecom": [],
+        "address": [],
+        "photo": [],
+        "qualification": [],
+        "communication": [],
+        "resourceType": "Practitioner"
+      }
+    }
+  ]
+}

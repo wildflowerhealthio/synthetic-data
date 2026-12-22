@@ -58,6 +58,7 @@
   "resultsInterpreter": [
     {
       "extension": [],
+      "display": "MORIN DR. LUCIE",
       "identifier": {
         "extension": [],
         "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",
@@ -68,6 +69,7 @@
     },
     {
       "extension": [],
+      "display": "BHATT DR. SUNITA",
       "identifier": {
         "extension": [],
         "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",

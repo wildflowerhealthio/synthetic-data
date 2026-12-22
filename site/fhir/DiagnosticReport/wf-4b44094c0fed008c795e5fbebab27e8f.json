@@ -58,6 +58,7 @@
   "resultsInterpreter": [
     {
       "extension": [],
+      "display": "OKAFOR DR. NKECHI",
       "identifier": {
         "extension": [],
         "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",

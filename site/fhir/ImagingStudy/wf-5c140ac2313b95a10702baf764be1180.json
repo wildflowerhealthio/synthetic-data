@@ -1,5 +1,5 @@
 {
-  "id": "wf-c10a3ee67fe96f06063e7fa5fde1b961",
+  "id": "wf-5c140ac2313b95a10702baf764be1180",
   "meta": {
     "profile": [],
     "security": [],
@@ -10,11 +10,6 @@
   "extension": [],
   "modifierExtension": [],
   "identifier": [
-    {
-      "extension": [],
-      "system": "https://wildflowerhealth.io/fhir/sid/dicom",
-      "value": "e01808957f8b2425"
-    },
     {
       "extension": [],
       "system": "urn:dicom:uid",
@@ -43,12 +38,13 @@
   "basedOn": [
     {
       "extension": [],
+      "display": "Accession XR26-0104417",
       "identifier": {
         "extension": [],
-        "system": "https://wildflowerhealth.io/fhir/sid/dicom",
-        "value": "b8d43200ce266935"
+        "system": "https://wildflowerhealth.io/fhir/sid/dicom/accession-number",
+        "value": "XR26-0104417"
       },
-      "reference": "ServiceRequest/wf-ec92b276ee11a81d255b9eafd03cdc8e",
+      "reference": "ServiceRequest/wf-1871858e03f08f6ce4110df1aa6ac885",
       "type": "ServiceRequest"
     }
   ],

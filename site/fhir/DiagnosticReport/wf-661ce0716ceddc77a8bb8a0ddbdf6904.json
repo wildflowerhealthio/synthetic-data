@@ -58,6 +58,7 @@
   "resultsInterpreter": [
     {
       "extension": [],
+      "display": "BHATT DR. SUNITA",
       "identifier": {
         "extension": [],
         "system": "https://wildflowerhealth.io/fhir/sid/lifelabs/practitioner-name",

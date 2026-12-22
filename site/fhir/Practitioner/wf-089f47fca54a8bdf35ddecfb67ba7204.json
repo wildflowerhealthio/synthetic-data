@@ -1,0 +1,33 @@
+{
+  "id": "wf-089f47fca54a8bdf35ddecfb67ba7204",
+  "contained": [],
+  "extension": [],
+  "modifierExtension": [],
+  "identifier": [
+    {
+      "extension": [],
+      "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
+      "value": "DR S BHATT"
+    }
+  ],
+  "name": [
+    {
+      "extension": [],
+      "family": "BHATT",
+      "given": [
+        "S"
+      ],
+      "prefix": [
+        "DR"
+      ],
+      "suffix": [],
+      "text": "DR S BHATT"
+    }
+  ],
+  "telecom": [],
+  "address": [],
+  "photo": [],
+  "qualification": [],
+  "communication": [],
+  "resourceType": "Practitioner"
+}

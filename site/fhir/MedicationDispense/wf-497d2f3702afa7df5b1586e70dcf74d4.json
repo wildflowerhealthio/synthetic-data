@@ -35,6 +35,7 @@
       "url": "http://schemas.carebook.com/v1/fhir/medicationdispense/extension/medicationrecord-processor",
       "valueReference": {
         "extension": [],
+        "display": "Rexall (store 7128)",
         "identifier": {
           "extension": [],
           "value": "pharmacy-7128"

@@ -64,9 +64,10 @@
     "display": "DR L MORIN",
     "identifier": {
       "extension": [],
-      "system": "https://wildflowerhealth.io/fhir/identifier/practitioner-name",
+      "system": "https://mypharmacy.shoppersdrugmart.ca/fhir/identifier/practitioner-name",
       "value": "DR L MORIN"
     },
+    "reference": "Practitioner/wf-12454a417182a912e7275eb526989141",
     "type": "Practitioner"
   },
   "reasonCode": [],

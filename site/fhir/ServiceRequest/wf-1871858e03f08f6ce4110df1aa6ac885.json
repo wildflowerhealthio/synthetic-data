@@ -1,5 +1,5 @@
 {
-  "id": "wf-ec92b276ee11a81d255b9eafd03cdc8e",
+  "id": "wf-1871858e03f08f6ce4110df1aa6ac885",
   "meta": {
     "profile": [],
     "security": [],
@@ -12,12 +12,17 @@
   "identifier": [
     {
       "extension": [],
-      "system": "https://wildflowerhealth.io/fhir/sid/dicom",
-      "value": "b8d43200ce266935"
-    },
-    {
-      "extension": [],
-      "system": "https://wildflowerhealth.io/fhir/sid/dicom",
+      "system": "https://wildflowerhealth.io/fhir/sid/dicom/accession-number",
+      "type": {
+        "extension": [],
+        "coding": [
+          {
+            "extension": [],
+            "code": "ACSN",
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203"
+          }
+        ]
+      },
       "value": "XR26-0104417"
     }
   ],
