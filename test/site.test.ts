@@ -47,13 +47,37 @@ describe('the emitted data set', () => {
   })
 
   test('writes every file its header lists, as assembled', async () => {
-    const paths = header.people.flatMap((person) => [...person.resources, ...person.staticFiles])
+    const paths = header.people.flatMap((person) => [
+      ...(person.bundle === undefined ? [] : [person.bundle]),
+      ...person.resources,
+      ...person.staticFiles,
+    ])
     expect(paths.length).toBeGreaterThan(0)
     const assembled = new Map(first.map((file) => [file.path, bytesOf(file)]))
     for (const path of new Set(paths)) {
       expect(await readWritten(directory, path), path).toEqual(assembled.get(path))
     }
-    expect(assembled.size).toBe(header.totals.resources + header.totals.staticFiles + 1)
+    const { people, resources, staticFiles } = header.totals
+    expect(assembled.size).toBe(people + resources + staticFiles + 1)
+  })
+
+  test('reads back everyone from a file each and their source files', async () => {
+    const fetched: string[] = []
+    const written = (path: string): Effect.Effect<Uint8Array> => {
+      fetched.push(path)
+      return Effect.promise(() => readWritten(directory, path))
+    }
+    const resources = await Effect.runPromise(
+      Snapshot.Reader.readMemberResources(
+        {
+          text: (path) => Effect.map(written(path), (bytes) => new TextDecoder().decode(bytes)),
+          bytes: written,
+        },
+        header.people
+      )
+    )
+    expect(resources).toHaveLength(header.totals.resources)
+    expect(fetched).toHaveLength(header.totals.people + header.totals.staticFiles)
   })
 
   test('lists the family, each with one Patient', () => {

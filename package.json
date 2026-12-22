@@ -18,6 +18,7 @@
     "@wildflowerhealthio/har-importer-core": "link:wildflower/slices/importer/har-importer-core",
     "@wildflowerhealthio/importer-core": "link:wildflower/slices/importer/importer-core",
     "@wildflowerhealthio/importer-fundamentals": "link:wildflower/slices/importer/importer-fundamentals",
+    "@wildflowerhealthio/lifelabs-pdf-importer-core": "link:wildflower/slices/importer/lifelabs-pdf-importer-core",
     "@wildflowerhealthio/synthetic-data-core-js": "link:wildflower/apps/synthetic-data/synthetic-data-core-js",
     "@wildflowerhealthio/synthetic-data-dicom": "link:wildflower/apps/synthetic-data/synthetic-data-dicom",
     "@wildflowerhealthio/synthetic-data-fhir-sync-pebble": "link:wildflower/apps/synthetic-data/synthetic-data-fhir-sync-pebble",

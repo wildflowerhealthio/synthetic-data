@@ -1,6 +1,6 @@
 /**
  * Emit the data set into `site/`, the tree GitHub Pages publishes: `index.json`,
- * `fhir/<Type>/<id>.json`, the `har/` and `dicom/` files the resources were
+ * `fhir/<Type>/<id>.json`, `people/<key>.json`, the `har/` and `dicom/` files the resources were
  * imported from, `NOTICE` and `index.html`. `site/` is replaced whole.
  *
  * Run it with `vp run emit`, then commit `site/`.

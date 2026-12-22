@@ -7,7 +7,7 @@ reading**.
 
 The records are made by Wildflower's real importers wherever one exists, so they
 look exactly like an import would. The pharmacy HARs go through the HAR importer.
-The lab results go through the LifeLabs importer's own synthesis. The watch data
+The lab reports go through the LifeLabs importer, without being printed to a PDF. The watch data
 is built with FHIR Sync for Pebble's builders. The X-ray goes through the DICOM
 importer. Every person, account, address and identifier is fictional.
 
@@ -153,13 +153,15 @@ As of 2026-09-28:
 
 | Person | Pharmacy | Labs | Pebble | Imaging | Files                         |
 | ------ | -------- | ---- | ------ | ------- | ----------------------------- |
-| Warren | 18       | 57   | —      | 3       | Rexall HAR, chest X-ray DICOM |
-| Tyra   | 14       | 16   | 2,123  | —       | Shoppers HAR                  |
-| Beau   | 17       | 41   | —      | —       | Shoppers HAR                  |
-| Fern   | 7        | 57   | —      | —       | Shoppers HAR                  |
+| Warren | 20       | 57   | —      | 3       | Rexall HAR, chest X-ray DICOM |
+| Tyra   | 15       | 16   | 2,126  | —       | Shoppers HAR                  |
+| Beau   | 18       | 41   | —      | —       | Shoppers HAR                  |
+| Fern   | 8        | 57   | —      | —       | Shoppers HAR                  |
 
-One resource is shared between people: the Practitioner for Dr Bhatt, who
-orders or is copied on Tyra's, Beau's and Fern's labs.
+Two resources are shared between people, both for Dr Bhatt. One Practitioner is
+from the labs, where she orders or is copied on Tyra's, Beau's and Fern's. The
+other is from the pharmacy, where she prescribes for Tyra and Beau. A shared
+resource names no source file.
 
 ## Setup
 
@@ -228,8 +230,8 @@ The content checks, in `test/`, are:
   - each person has exactly their own prescriptions and fills, and every one
     is filed on that Patient;
   - each Shoppers account manages one person, no Patient links to another or
-    carries an account identifier, and no two people share a pharmacy
-    resource;
+    carries an account identifier, and the only pharmacy resource two
+    people share is their prescriber;
   - the X-ray was taken on the day of the cough visit.
 - **Products** (`products`): the catalogue lists exactly what is dispensed,
   each DIN is unique, and each has a DPD drug code.
@@ -244,6 +246,8 @@ lays it out:
   summary, Patient ids and files, the as-of date and the Wildflower commit it
   was generated at.
 - `fhir/<Type>/<id>.json`: one importer-output resource per file.
+- `people/<key>.json`: all of one person's resources in one file, a FHIR
+  `Bundle` of type `collection`, so a reader loads a person in one request.
 - `har/` and `dicom/`: the files the records were imported from, linked from
   their source-file DocumentReferences' relative `attachment.url`.
 - `NOTICE` (also in `dicom/`) and a minimal `index.html`.
